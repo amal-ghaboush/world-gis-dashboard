@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>World Data Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/leaflet-measure/dist/leaflet-measure.css">
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet-measure/dist/leaflet-measure.js"></script>
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet.fullscreen@1.6.0/Control.FullScreen.css">
+
+<script src="https://unpkg.com/leaflet.fullscreen@1.6.0/Control.FullScreen.js"></script>
+
+</head>
+
+<body>
+
+<h2>🌍 World GDP & Population Dashboard</h2>
+
+<div style="text-align:center">
+
+<select id="yearSelect"></select>
+
+<select id="dataType">
+    <option value="gdp">GDP</option>
+    <option value="population">Population</option>
+</select>
+
+<input id="searchBox" placeholder="Search country..." />
+
+<button id="searchBtn">
+Search
+</button>
+
+<button onclick="resetMap()">Reset</button>
+
+<button onclick="downloadMap()">
+Download Map
+</button>
+<button onclick="locateMe()">
+My Location
+</button>
+
+</div>
+
+<div id="loading">Loading...</div>
+<div id="countryInfo">
+Move mouse over a country
+</div>
+
+<div id="map"></div>
+
+<div id="modeTitle"></div>
+
+<div id="stats"></div>
+
+<canvas id="chart"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
